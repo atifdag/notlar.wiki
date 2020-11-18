@@ -14,7 +14,7 @@
 `alter user "kullaniciadi" with superuser createdb createrole;`
 
 ### PostreSQL'i uzaktan erişime açma
-/etc/postgresql/x/main/postgresql.conf dosyasındaki listen_addresses='localhost' satırı listen_addresses='*' olarak değiştilmeli
+/etc/postgresql/x/main/postgresql.conf dosyasındaki `listen_addresses='localhost'` satırı `listen_addresses='*'` olarak değiştilmeli
 
-// /etc/postgresql/x/main/pg_hba.conf dosyasına aşağıdaki satır eklenmeli
-host all all all md5
+/etc/postgresql/x/main/pg_hba.conf dosyasına aşağıdaki satır eklenmeli
+`host all all all md5`
