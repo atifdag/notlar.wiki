@@ -1,6 +1,7 @@
 Chocolatey, Windows için bir uygulama paket yöneticisidir. MacOS ve Linux'taki dpkg, apt-get, homebrew gibi. Administrator yetkisiyle PowerShell komut satırından https://chocolatey.org adresinde yer alan paketlerin kurma, güncelleme ve kaldırma işlemleri kolaylıkla yapılabilir.
 # Chocolatey Kurulumu
 Aşağıdaki komut PowerShell üzerinden Administrator yetkisi ile çalıştırılır:
+
 `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
 # Paketlerin Kurulması
 Kurulmak istenilen uygulamaların PowerShell komutları aşağıdadır:
