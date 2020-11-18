@@ -26,4 +26,5 @@ Kurulmak istenilen uygulamaların PowerShell komutları aşağıdadır:
 `choco install 7zip adobereader android-sdk dotnet-aspnetruntime dotnet-desktopruntime dotnet-sdk firefox-dev git github-desktop golang googlechrome gradle jdk8 microsoft-edge mongodb mysql nodejs notepadplusplus pgadmin4 php php-manager postgresql postman powershell-core putty putty python redis-64 resharper sql-server-2019 sql-server-management-studio urlrewrite visualstudio2019enterprise vlc vscode-csharp vscode-go vscode-icons vscode-intellicode vscode-powershell vscode-python vscode-tslint webdeploy winscp `
 # Tüm Paketlerin Güncellenmesi
 Aşağıdaki komut PowerShell üzerinden Administrator yetkisi ile çalıştırılır:
+
 `choco upgrade all`
