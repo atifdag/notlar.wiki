@@ -90,3 +90,6 @@ server {
 
 `service nginx restart`
 
+# .NET Kurulması
+
+[https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu)
