@@ -21,65 +21,39 @@
 `touch /etc/nginx/sites-enabled/mydomain.com.conf`
 
 # /etc/nginx/sites-enabled/mydomain.com.conf İçeriği
-
+{
 server {
-
-	server_name mydomain.com;
-
-        listen 80;
-
-	return 301 http://www.mydomain.com$request_uri;
-
+	server_name domurtech.com;
+	listen 80;
+	return 301 http://www.domurtech.com$request_uri;
 }
 
-`server {`
+server {
+	server_name www.domurtech.com;
+	listen 80;
+	listen [::]:80;
+	root /var/www/domurtech.com/www;
+	index index.html;
+	location / {
+		try_files $uri $uri/ /index.html;
+	}
+}
 
-	`server_name www.mydomain.com;`
+server {
+	server_name admin.domurtech.com;
+	listen 80;
+	listen [::]:80;
+	root /var/www/domurtech.com/admin;
+	index index.html;
+	location / {
+		try_files $uri $uri/ /index.html;
+	}
+}
 
-	`listen 80;`
-
-	`listen [::]:80;`
-
-	`root /var/www/mydomain.com/www;`
-
-	`index index.html;`
-
-	`location / {`
-
-		`try_files $uri $uri/ /index.html;`
-
-	`}`
-
-`}`
-
-`server {`
-
-	`server_name admin.mydomain.com;`
-
-	`listen 80;`
-
-	`listen [::]:80;`
-
-	`root /var/www/mydomain.com/admin;`
-
-	`index index.html;`
-
-	`location / {`
-
-		`try_files $uri $uri/ /index.html;`
-
-	`}`
-
-`}`
-
-`server {`
-
-	`server_name api.mydomain.com;`
-
-	`location / {`
-
-		`proxy_pass http://localhost:2021;`
-
-	`}`
-
-`}`
+server {
+	server_name api.domurtech.com;
+	location / {
+		proxy_pass http://localhost:2021;
+	}
+}
+}
