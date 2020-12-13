@@ -22,7 +22,7 @@
 
 # /etc/nginx/sites-enabled/mydomain.com.conf İçeriği
 
-{
+
 
 server {
 
@@ -83,7 +83,5 @@ server {
 		proxy_pass http://localhost:2021;
 
 	}
-
-}
 
 }
