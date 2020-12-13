@@ -23,37 +23,63 @@
 # /etc/nginx/sites-enabled/mydomain.com.conf İçeriği
 
 `server {`
+
 	`server_name mydomain.com;`
+
 	`listen 80;`
+
 	`return 301 http://www.mydomain.com$request_uri;`
+
 `}`
 
 `server {`
+
 	`server_name www.mydomain.com;`
+
 	`listen 80;`
+
 	`listen [::]:80;`
+
 	`root /var/www/mydomain.com/www;`
+
 	`index index.html;`
+
 	`location / {`
+
 		`try_files $uri $uri/ /index.html;`
+
 	`}`
+
 `}`
 
 `server {`
+
 	`server_name admin.mydomain.com;`
+
 	`listen 80;`
+
 	`listen [::]:80;`
+
 	`root /var/www/mydomain.com/admin;`
+
 	`index index.html;`
+
 	`location / {`
+
 		`try_files $uri $uri/ /index.html;`
+
 	`}`
+
 `}`
 
 `server {`
-	`server_name api.mydomain.com;`
-	`location / {`
-		`proxy_pass http://localhost:2021;`
-	`}`
-`}`
 
+	`server_name api.mydomain.com;`
+
+	`location / {`
+
+		`proxy_pass http://localhost:2021;`
+
+	`}`
+
+`}`
