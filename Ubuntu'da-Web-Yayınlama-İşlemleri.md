@@ -80,7 +80,7 @@ server {
 
 	location / {
 
-		proxy_pass http://localhost:2021;
+		proxy_pass https://localhost:5001;
 
 	}
 
@@ -137,3 +137,13 @@ SyslogIdentifier=mydomain
 Environment=ASPNETCORE_ENVIRONMENT=Production
 
 [Install]
+
+WantedBy=multi-user.target
+
+# Kestrel Servisinin Kurulması
+
+`systemctl enable api.mydomain.com.service`
+
+`systemctl start api.mydomain.com.service`
+
+`service nginx restart`
