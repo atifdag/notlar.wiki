@@ -22,15 +22,15 @@
 
 # /etc/nginx/sites-enabled/mydomain.com.conf İçeriği
 
-`server {`
+`server {
 
-	`server_name mydomain.com;`
+	server_name mydomain.com;
 
-	`listen 80;`
+        listen 80;
 
-	`return 301 http://www.mydomain.com$request_uri;`
+	return 301 http://www.mydomain.com$request_uri;
 
-`}`
+}`
 
 `server {`
 
