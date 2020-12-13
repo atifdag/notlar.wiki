@@ -103,3 +103,7 @@ server {
 `sudo apt update -y`
 
 `sudo apt install -y dotnet-sdk-5.0`
+
+# Test Api Projesi
+
+dotnet new webapi -o testapi
