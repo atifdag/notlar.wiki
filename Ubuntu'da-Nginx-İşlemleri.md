@@ -85,3 +85,8 @@ server {
 	}
 
 }
+
+# Nginx’in Yeniden Başlatılması
+
+`service nginx restart`
+
