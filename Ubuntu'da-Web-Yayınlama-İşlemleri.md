@@ -111,3 +111,29 @@ server {
 `dotnet publish testapi -c release -r linux-x64 --self-contained false`
 
 `cp -R testapi/bin/release/net5.0/linux-x64/publish/. /var/www/mydomain.com/api`
+
+# Kestrel Servisi
+
+`touch /etc/systemd/system/api.mydomain.com.service`
+
+# /etc/systemd/system/api.mydomain.com.service İçeriği
+
+[Unit]
+
+Description=mydomain
+
+[Service]
+
+WorkingDirectory=/var/www/mydomain.com/api
+
+ExecStart=/usr/bin/dotnet /var/www/mydomain.com/api/testapi.dll
+
+Restart=always
+
+RestartSec=10
+
+SyslogIdentifier=mydomain
+
+Environment=ASPNETCORE_ENVIRONMENT=Production
+
+[Install]
