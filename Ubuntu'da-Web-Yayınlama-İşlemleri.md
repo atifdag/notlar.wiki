@@ -92,4 +92,14 @@ server {
 
 # .NET Kurulması
 
-[https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu)
+`wget https://packages.microsoft.com/config/ubuntu/20.10/packages-microsoft-prod.deb -O packages-microsoft-prod.deb`
+
+`sudo dpkg -i packages-microsoft-prod.deb`
+
+`sudo apt update -y`
+
+`sudo apt install -y apt-transport-https`
+
+`sudo apt update -y`
+
+`sudo apt install -y dotnet-sdk-5.0`
