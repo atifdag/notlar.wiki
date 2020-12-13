@@ -22,7 +22,7 @@
 
 # /etc/nginx/sites-enabled/mydomain.com.conf İçeriği
 
-`server {
+server {
 
 	server_name mydomain.com;
 
@@ -30,7 +30,7 @@
 
 	return 301 http://www.mydomain.com$request_uri;
 
-}`
+}
 
 `server {`
 
