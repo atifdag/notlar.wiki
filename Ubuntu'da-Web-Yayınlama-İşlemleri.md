@@ -106,4 +106,8 @@ server {
 
 # Test Api Projesi
 
-dotnet new webapi -o testapi
+`dotnet new webapi -o testapi`
+
+`dotnet publish testapi -c release -r linux-x64 --self-contained false`
+
+`cp -R testapi/bin/release/net5.0/linux-x64/publish/. /var/www/mydomain.com/api`
