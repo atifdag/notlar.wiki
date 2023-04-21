@@ -9,4 +9,4 @@
 # Seq
 `docker run --name seq -p 5341:80 -d --restart unless-stopped -e ACCEPT_EULA=Y -v c:/dockervolumes/seq/data:/data datalust/seq:latest`
 # MariaDB
-docker run --name mariadb -p 3306:3306 -d -e "MARIADB_USER=user1" -e "MARIADB_PASSWORD=Pss123!" -e "MARIADB_ROOT_PASSWORD=Pss123!" -v c:/dockervolumes/mariadb/:/var/lib/mysql mariadb:latest
+`docker run --name mariadb -p 3306:3306 -d -e "MARIADB_USER=user1" -e "MARIADB_PASSWORD=Pss123!" -e "MARIADB_ROOT_PASSWORD=Pss123!" -v c:/dockervolumes/mariadb/:/var/lib/mysql mariadb:latest`
