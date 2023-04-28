@@ -1,7 +1,7 @@
 # Redis
-`docker run --name redis -p 6379:6379 -v c:/dockervolumes/redis/data:/data redis`
+`docker run --name redis -p 6379:6379 -v c:/dockervolumes/redis/data:/data redis:latest`
 # PostgreSQL
-`docker run --name postgresql -p 5432:5432 -d -e "POSTGRES_PASSWORD=parola" -v c:/dockervolumes/postgresql/data/:/var/lib/postgresql/data postgres`
+`docker run --name postgresql -p 5432:5432 -d -e "POSTGRES_PASSWORD=parola" -v c:/dockervolumes/postgresql/data/:/var/lib/postgresql/data postgres:latest`
 # Microsoft SQL Server
 `docker run --name mssql -p 1433:1433 -d -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=parola" -v c:/dockervolumes/mssql/data:/var/opt/mssql/data -v c:/dockervolumes/mssql/log:/var/opt/mssql/log -v c:/dockervolumes/mssql/secrets:/var/opt/mssql/secrets mcr.microsoft.com/mssql/server:2022-latest`
 # Seq
